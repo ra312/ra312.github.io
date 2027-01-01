@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dr Rauan Akylzhanov — Mathematician: Spectral Theory & Noncommutative Analysis</title>
-  <meta name="description" content="Personal site of Dr Rauan Akylzhanov — mathematician working on noncommutative harmonic analysis, spectral theory and the mathematics of deep learning." />
+  <title>Dr Rauan Akylzhanov — Mathematician: Trustworthy AI and Harmonic Analysis</title>
+  <meta name="description" content="Personal site of Dr Rauan Akylzhanov — mathematician working on when the results of AI systems can be trusted, with a background in harmonic analysis and operator algebras." />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -24,6 +24,7 @@
       --link:    #44403c;
       --max:     720px;
       --gap:     2.25rem;
+      --serif:   "Source Serif 4", Georgia, serif;
       --sans:    "Source Sans 3", "Source Sans Pro", -apple-system, sans-serif;
     }
 
@@ -31,7 +32,7 @@
 
     body {
       font-family: var(--sans);
-      font-weight: 300;
+      font-weight: 400;
       background: var(--paper);
       color: var(--ink);
       line-height: 1.65;
@@ -103,7 +104,7 @@
       font-size: .95rem;
       color: var(--muted);
       margin-top: .5rem;
-      font-weight: 300;
+      font-weight: 400;
     }
 
     .contact {
@@ -136,7 +137,6 @@
     }
 
     .lead {
-      text-align: justify;
       font-size: .98rem;
       margin-bottom: 1rem;
       color: var(--ink);
@@ -195,7 +195,7 @@
       border-collapse: collapse;
       margin-bottom: .25rem;
       font-size: .95rem;
-      font-weight: 300;
+      font-weight: 400;
     }
 
     .pub-table td {
@@ -263,7 +263,6 @@
       margin-top: .35rem;
       color: var(--ink);
       line-height: 1.55;
-      text-align: justify;
     }
 
     .subheading {
@@ -289,6 +288,16 @@
       color: var(--muted);
       font-weight: 400;
     }
+
+    /* Serif for reading, sans for labels and navigation */
+    .name, .section-title, .lead, .entry-desc, .entry-title, .pub-title-em, .year-heading { font-family: var(--serif); }
+    .name, .section-title { font-weight: 600; }
+    .name em { font-weight: 600; font-style: normal; color: inherit; }
+    .lead { font-size: 1.05rem; line-height: 1.6; }
+    .entry-title { font-size: 1.05rem; }
+    .entry-desc { font-size: .97rem; line-height: 1.6; }
+    .entry-sub { font-style: normal; }
+    .pub-venue, .entry-year { font-size: .86rem; }
 
     @media (max-width: 540px) {
       .entry { grid-template-columns: 1fr; }
@@ -317,67 +326,90 @@
   <!-- ── Header ──────────────────────────────────────────────────────────── -->
   <header>
     <h1 class="name">Dr Rauan <em>Akylzhanov</em></h1>
-    <p class="tagline">Noncommutative harmonic analysis &amp; spectral theory &nbsp;·&nbsp; Mathematics of deep learning &nbsp;·&nbsp; Almaty, Kazakhstan</p>
+    <p class="tagline">Trustworthy evaluation of AI systems &nbsp;·&nbsp; Harmonic analysis &amp; operator algebras &nbsp;·&nbsp; Almaty, Kazakhstan</p>
     <p class="tagline">Endorsed by the Royal Society under the UK Global Talent route (Exceptional Promise, April 2026)</p>
     <div class="contact">
       <a href="mailto:akylzhanov.r@gmail.com">akylzhanov.r@gmail.com</a>
       <a href="https://scholar.google.com/citations?user=BAxsRYkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-      <a href="https://ra312.github.io" target="_blank" rel="noopener">ra312.github.io</a>
       <a href="https://github.com/ra312" target="_blank" rel="noopener">github/ra312</a>
-      <span>+7 701 211 4844</span>
+      <a href="https://orcid.org/0000-0001-8737-9268" target="_blank" rel="noopener">ORCID</a>
+      <a href="Akylzhanov_CV.pdf">CV (PDF)</a>
     </div>
   </header>
 
   <section id="research">
   <h2 class="section-title"><span class="chev">›</span>Research</h2>
 
-  <div class="pull-quote">
-    <div class="label">Core question</div>
-    How far can the spectral decay of a single Dirac-type operator carry analysis, on groups,
-    quantum groups and von Neumann algebras, and in the geometry of neural-network training?
-  </div>
-
   <p class="lead">
-    My research is about how the spectrum of an operator controls analysis where classical
-    Fourier analysis is not available: <strong>non-abelian and non-unimodular groups, compact
-    quantum groups, and general von Neumann algebras</strong>. Multipliers are the operators
-    affiliated with the algebra, and the decay of the spectral projections of one Dirac- or
-    Laplace-type operator is enough to prove sharp
-    L<sup>p</sup>–L<sup>q</sup> estimates, Hardy–Littlewood–Paley inequalities and
-    Hörmander–Mikhlin multiplier theorems. Key collaborations include work with Michael Ruzhansky on spectral multipliers and with Alexis Arnaudon on contractions of group representations via geometric quantization.
+    I am a mathematician working on <strong>when the results of AI systems can be trusted, and how to prove it</strong>.
+    My background is in harmonic analysis and operator algebras (PhD, Imperial College London).
+    I kept publishing in mathematics while working in industry, and I now want to return to research full time,
+    on problems where mathematics meets AI.
   </p>
 
-  <p class="lead">
-    I am developing two linked programmes, set out in grant proposals prepared with
-    Michael Ruzhansky:
-    (i) <strong>regularity of spectral and Fourier multipliers in affiliated von Neumann
-    algebras</strong>, with heat and Klein–Gordon decay estimates governed by an intrinsic
-    spectral dimension; and
-    (ii) a <strong>global pseudo-differential calculus directly on von Neumann algebras</strong>,
-    combining compatible Fourier structures, quantum Riemannian geometry and Safarov's
-    connection-based calculus, with L<sup>p</sup> regularity, Gårding-type inequalities and
-    applications to nonlinear evolution equations. The test cases are quantum tori, quantum
-    Euclidean spaces, quantum groups and symmetric spaces.
-  </p>
+  <h3 class="subheading">Trustworthy AI</h3>
 
-  <p class="lead">
-    A second strand applies the same spectral and geometric toolkit to the
-    <strong>mathematics of deep learning</strong>: the geometry of loss landscapes, degenerate
-    minima and the training dynamics of neural networks, and the structure of learned
-    representations. As one probe, I use <strong>log-signature representations of sequences</strong>
-    to study how transformers compress and organise contextual information. Recent work explores bridging byte-latent transformers with Qwen bodies through representation re-alignment, combining subword tokenization with continuous latent representations.
-  </p>
+    <div class="entry">
+      <div class="entry-year">LLM judges</div>
+      <div class="entry-body">
+        <div class="entry-title">When can an automated judge be trusted?</div>
+        <div class="entry-sub">Work on Bittensor, a decentralised AI network, at HighSky, 2023 – 2025</div>
+        <div class="entry-desc">
+          On Bittensor, AI models compete and independent validators score their answers, so everything rests on how good the scoring is. I trained 7B language models there with reinforcement learning against an LLM judge, and built an offline judge that agreed with the network’s score to within about 1–2 percent. That agreement came with no formal guarantee, and it could have failed when the questions changed. Giving such judges a guarantee is the question I want to work on.
+        </div>
+      </div>
+    </div>
 
-  <p class="lead">
-    Alongside research I work in industry. I am currently at <strong>Kaspi Bank</strong>
-    (AI strategy and statistical modelling), and before that worked on tabular foundation
-    models and LLM evaluation at <strong>HighSky</strong> (2024–2026).
-  </p>
+    <div class="entry">
+      <div class="entry-year">KazByte</div>
+      <div class="entry-body">
+        <div class="entry-title">Can a frozen language model read Kazakh as bytes?</div>
+        <div class="entry-sub"><a href="https://arxiv.org/abs/2603.27859" target="_blank" rel="noopener">arXiv:2603.27859</a> (design paper), with experiments in progress</div>
+        <div class="entry-desc">
+          The idea and method are mine. I test them in collaboration with ISSAI, Nazarbayev University, which provided computing infrastructure and a PhD student. Success criteria are fixed before each test. A first recipe failed them. In the latest test, which is unpublished and not in the arXiv paper, a small byte encoder scored 87.8% on a Kazakh benchmark against 88.7% with native tokens (one seed), and the preset non-inferiority test was inconclusive.
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-year">Tabular model</div>
+      <div class="entry-body">
+        <div class="entry-title">How should a foundation model for tables be trained and tested?</div>
+        <div class="entry-sub">Work at a fintech startup, 2025 – 2026</div>
+        <div class="entry-desc">
+          I worked with a colleague on a tabular foundation model, in PyTorch and JAX, following the approach of <a href="https://arxiv.org/abs/2207.01848" target="_blank" rel="noopener">TabPFN</a>, in which a model learns from synthetic tables before it sees real ones. I designed the synthetic data generation and the evaluation.
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-year">GSHM</div>
+      <div class="entry-body">
+        <div class="entry-title">Machine-checked mathematics in Lean 4</div>
+        <div class="entry-sub"><a href="https://github.com/Reasoning-Machine-Lab/GSHM/tree/tauceti-classical" target="_blank" rel="noopener">github.com/Reasoning-Machine-Lab/GSHM</a>, in progress</div>
+        <div class="entry-desc">
+          A noncommutative version of the Grafakos–Slavíková endpoint multiplier theorem. The bound for finitely many frequency bands over concrete von Neumann algebras is checked in Lean, from the theorem's own hypotheses and eight cited axioms taken from the literature. Written with an AI coding agent under rules that reserve statements and axioms for my approval.
+        </div>
+      </div>
+    </div>
 
   <p class="note-link">
-    <a href="log-signature-attention.html">
-      Note: Log-signatures as structured compression and probes of representation geometry (March 2026)
-    </a>
+    <a href="blog/post.html?slug=tropical-ptq-certificate">Research proposal: Can tropical geometry certify quantisation? (June 2026)</a>
+  </p>
+
+  <h3 class="subheading">Foundations: harmonic analysis and operator algebras</h3>
+
+  <p class="lead">
+    My published work is about how the spectrum of an operator controls analysis where classical
+    Fourier analysis is not available: <strong>non-abelian and non-unimodular groups, compact
+    quantum groups, and general von Neumann algebras</strong>. The results include
+    L<sup>p</sup>–L<sup>q</sup> estimates, Hardy–Littlewood–Paley inequalities and
+    Hörmander–Mikhlin multiplier theorems, with applications to the decay of heat flows.
+  </p>
+
+  <p class="lead">
+    <strong>Other interests:</strong> the geometry of loss landscapes and training dynamics, and
+    <a href="log-signature-attention.html">log-signatures as summaries of long sequences</a> (exploratory note, March 2026).
   </p>
 </section>
 
@@ -386,14 +418,26 @@
   <section id="publications">
     <h2 class="section-title"><span class="chev">›</span>Publications</h2>
 
-    <p class="pub-blurb"><strong>12</strong> peer-reviewed articles, <strong>2</strong> preprints; <strong>220+</strong> citations; h-index <strong>7</strong> (Google Scholar, 2026).
+    <p class="pub-blurb"><strong>11</strong> journal articles, <strong>2</strong> preprints; <strong>253</strong> citations; h-index <strong>7</strong> (Google Scholar, December 2026).
       For live metrics see
       <a href="https://scholar.google.com/citations?user=BAxsRYkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.</p>
+
+    <h3 class="year-heading">2026</h3>
+    <table class="pub-table">
+      <tr>
+        <td class="pub-num">1.</td>
+        <td class="pub-cell">
+          <span class="pub-title-em"><a href="https://arxiv.org/abs/2603.27859" target="_blank" rel="noopener">KazByte: Adapting Qwen models to Kazakh via byte-level adapter</a></span>
+          <div class="pub-authors">R. Akylzhanov</div>
+          <div class="pub-venue">arXiv preprint arXiv:2603.27859</div>
+        </td>
+      </tr>
+    </table>
 
     <h3 class="year-heading">2025</h3>
     <table class="pub-table">
       <tr>
-        <td class="pub-num">1.</td>
+        <td class="pub-num">2.</td>
         <td class="pub-cell">
           <span class="pub-title-em"><a href="https://arxiv.org/abs/2503.01240" target="_blank" rel="noopener">Hörmander–Mikhlin type theorem on non-commutative spaces</a></span>
           <div class="pub-authors">R. Akylzhanov, M. Ruzhansky, K. Tulenov</div>
@@ -405,7 +449,7 @@
     <h3 class="year-heading">2022</h3>
     <table class="pub-table">
       <tr>
-        <td class="pub-num">2.</td>
+        <td class="pub-num">3.</td>
         <td class="pub-cell">
           <span class="pub-title-em"><a href="https://doi.org/10.1007/s00209-022-03143-z" target="_blank" rel="noopener">Norms of certain functions of a distinguished Laplacian on the <em>ax</em>+<em>b</em> groups</a></span>
           <div class="pub-authors">R. Akylzhanov, Y. Kuznetsova, M. Ruzhansky, H. Zhang</div>
@@ -417,7 +461,7 @@
     <h3 class="year-heading">2020</h3>
     <table class="pub-table">
       <tr>
-        <td class="pub-num">3.</td>
+        <td class="pub-num">4.</td>
         <td class="pub-cell">
           <span class="pub-title-em"><a href="https://doi.org/10.1007/s11005-019-01212-9" target="_blank" rel="noopener">Contractions of group representations via geometric quantization</a></span>
           <div class="pub-authors">R. Akylzhanov, A. Arnaudon</div>
@@ -425,7 +469,7 @@
         </td>
       </tr>
       <tr>
-        <td class="pub-num">4.</td>
+        <td class="pub-num">5.</td>
         <td class="pub-cell">
           <span class="pub-title-em"><a href="https://doi.org/10.1016/j.jfa.2019.108324" target="_blank" rel="noopener">L<sup>p</sup>–L<sup>q</sup> multipliers on locally compact groups</a></span>
           <div class="pub-authors">R. Akylzhanov, M. Ruzhansky</div>
@@ -433,7 +477,7 @@
         </td>
       </tr>
       <tr>
-        <td class="pub-num">5.</td>
+        <td class="pub-num">6.</td>
         <td class="pub-cell">
           <span class="pub-title-em"><a href="https://doi.org/10.1007/s13324-020-00376-1" target="_blank" rel="noopener">Re-expansions on compact Lie groups</a></span>
           <div class="pub-authors">R. Akylzhanov, E. Liflyand, M. Ruzhansky</div>
@@ -445,7 +489,7 @@
     <h3 class="year-heading">2019</h3>
     <table class="pub-table">
       <tr>
-        <td class="pub-num">6.</td>
+        <td class="pub-num">7.</td>
         <td class="pub-cell">
           <span class="pub-title-em"><a href="https://doi.org/10.1016/j.jmaa.2019.07.010" target="_blank" rel="noopener">Hardy–Littlewood, Hausdorff–Young–Paley inequalities, and L<sup>p</sup>–L<sup>q</sup> Fourier multipliers on compact homogeneous manifolds</a></span>
           <div class="pub-authors">R. Akylzhanov, M. Ruzhansky, E. Nursultanov</div>
@@ -457,7 +501,7 @@
     <h3 class="year-heading">2018</h3>
     <table class="pub-table">
       <tr>
-        <td class="pub-num">7.</td>
+        <td class="pub-num">8.</td>
         <td class="pub-cell">
           <span class="pub-title-em"><a href="https://doi.org/10.1007/s00220-018-3219-4" target="_blank" rel="noopener">Smooth dense subalgebras and Fourier multipliers on compact quantum groups</a></span>
           <div class="pub-authors">R. Akylzhanov, S. Majid, M. Ruzhansky</div>
@@ -469,7 +513,7 @@
     <h3 class="year-heading">2017</h3>
     <table class="pub-table">
       <tr>
-        <td class="pub-num">8.</td>
+        <td class="pub-num">9.</td>
         <td class="pub-cell">
           <span class="pub-title-em"><a href="https://www.mathnet.ru/eng/emj262" target="_blank" rel="noopener">Net spaces on lattices, Hardy–Littlewood type inequalities, and their converses</a></span>
           <div class="pub-authors">R. Akylzhanov, M. Ruzhansky</div>
@@ -480,14 +524,6 @@
 
     <h3 class="year-heading">2016</h3>
     <table class="pub-table">
-      <tr>
-        <td class="pub-num">9.</td>
-        <td class="pub-cell">
-          <span class="pub-title-em"><a href="https://arxiv.org/abs/1510.06321" target="_blank" rel="noopener">Hausdorff–Young–Paley inequalities and L<sup>p</sup>–L<sup>q</sup> Fourier multipliers on locally compact groups</a></span>
-          <div class="pub-authors">R. Akylzhanov, M. Ruzhansky</div>
-          <div class="pub-venue">arXiv preprint arXiv:1510.06321</div>
-        </td>
-      </tr>
       <tr>
         <td class="pub-num">10.</td>
         <td class="pub-cell">
@@ -525,18 +561,6 @@
         </td>
       </tr>
     </table>
-
-    <h3 class="year-heading">2008</h3>
-    <table class="pub-table">
-      <tr>
-        <td class="pub-num">14.</td>
-        <td class="pub-cell">
-          <span class="pub-title-em">On an inequality for the non-increasing rearrangement of a function</span>
-          <div class="pub-authors">R. Akylzhanov</div>
-          <div class="pub-venue">Eurasian Mathematical Journal, no. 3, 34–36</div>
-        </td>
-      </tr>
-    </table>
   </section>
 
   <!-- ── Professional Experience ─────────────────────────────────────────── -->
@@ -544,87 +568,93 @@
     <h2 class="section-title"><span class="chev">›</span>Experience</h2>
 
     <div class="entry">
-      <div class="entry-year">2026 – present</div>
+      <div class="entry-year">Jun 2026 – present</div>
       <div class="entry-body">
         <div class="entry-title">Managing AI Strategy Expert</div>
         <div class="entry-sub">Kaspi.kz (Kaspi Bank), Data Factory, Almaty</div>
         <div class="entry-desc">
-          AI strategy and hands-on statistical modelling: hypothesis-testing library and
+          Enterprise agentic AI systems for core banking services; hypothesis-testing library and
           prediction pipelines for IT-monitoring alerts.
         </div>
       </div>
     </div>
 
     <div class="entry">
-      <div class="entry-year">2024 – 2026</div>
+      <div class="entry-year">Oct 2025 – Jun 2026</div>
+      <div class="entry-body">
+        <div class="entry-title">Contract Research Engineer</div>
+        <div class="entry-sub">Stealth fintech startup, remote</div>
+        <div class="entry-desc">
+          Worked with a colleague on a tabular foundation model, in PyTorch and JAX, following the approach of TabPFN.
+          Designed the synthetic data generation and the evaluation.
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-year">Dec 2023 – Oct 2025</div>
       <div class="entry-body">
         <div class="entry-title">Senior Research Engineer</div>
-        <div class="entry-sub">HighSky (highsky.io)</div>
+        <div class="entry-sub">HighSky, on the Bittensor decentralised AI network</div>
         <div class="entry-desc">
-          Tabular foundation models; per-feature transformer architecture with novel attention
-          mechanisms for mixed-type data; synthetic data generation from structural causal graphs
-          with diverse Bayesian priors; LLM evaluation (MMLU, GSM8K, HellaSwag, HumanEval);
-          agentic multi-step reasoning systems.
+          Fine-tuned 7B language models with reinforcement learning, with an LLM judge as critic, for mathematics, coding and logic.
+          Built a competing miner for LogicNet, a Bittensor subnet for mathematical reasoning, which reached the top of the subnet.
+          It is an agentic tool-calling system that routes each question to an exact computational tool or to a language model.
+          Calibrated an offline judge to within about 1–2 percent of the network’s score.
         </div>
       </div>
     </div>
 
     <div class="entry">
-      <div class="entry-year">2022 – 2024</div>
-      <div class="entry-body">
-        <div class="entry-title">Senior Machine Learning Engineer</div>
-        <div class="entry-sub">Delivery Hero SE</div>
-        <div class="entry-desc">
-          Transformer-based representation learning for structured product data; retrieval-augmented
-          generation (RAG) for natural language interfaces over large-scale product catalogues.
-          Awarded "Most Advanced Project" at Global Search Domain Project Week, January 2023.
-        </div>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="entry-year">2019 – 2022</div>
+      <div class="entry-year">Jul 2022 – Dec 2024</div>
       <div class="entry-body">
         <div class="entry-title">Machine Learning Engineer</div>
-        <div class="entry-sub">KCell JSC</div>
+        <div class="entry-sub">Delivery Hero SE</div>
         <div class="entry-desc">
-          Sequential modelling of behavioural time series at population scale (15M+ users);
-          RNN/LSTM architectures for socio-economic forecasting; representation learning for
-          heterogeneous customer data; churn prediction and lifetime value estimation.
+          Search ranking for shops and products; data pipelines for ranking models; support for putting models into production.
         </div>
       </div>
     </div>
 
     <div class="entry">
-      <div class="entry-year">2020 – 2021</div>
+      <div class="entry-year">Jul 2019 – Jun 2022</div>
       <div class="entry-body">
-        <div class="entry-title">Associate Professor, Computer Science</div>
-        <div class="entry-sub">Suleyman Demirel University, Almaty</div>
-        <div class="entry-desc">Taught data science and machine learning.</div>
+        <div class="entry-title">Machine Learning Engineer, Customer Value Management</div>
+        <div class="entry-sub">Kcell JSC, Almaty</div>
+        <div class="entry-desc">
+          Deep-learning (RNN/LSTM) and ensemble models of behavioural time series for more than 15 million customers;
+          MLOps for training and deployment.
+        </div>
       </div>
     </div>
 
     <div class="entry">
-      <div class="entry-year">2018 – 2019</div>
+      <div class="entry-year">Jun 2020 – Sep 2021</div>
       <div class="entry-body">
-        <div class="entry-title">Postdoctoral Research Associate <small style="font-weight:400">(EPSRC EP/R003025/1)</small></div>
+        <div class="entry-title">Assistant Professor, Computer Science</div>
+        <div class="entry-sub">Suleyman Demirel University, Almaty</div>
+        <div class="entry-desc">Taught data science, Python fundamentals and statistical learning.</div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-year">Oct 2018 – Sep 2019</div>
+      <div class="entry-body">
+        <div class="entry-title">Research Associate <small style="font-weight:400">(EPSRC EP/R003025/2)</small></div>
         <div class="entry-sub">Queen Mary University of London</div>
         <div class="entry-desc">
-          Harmonic analysis for Dirac-like operators affiliated with semi-finite von Neumann
-          algebras. Established Paley-type inequalities yielding a proof of the Hörmander
-          multiplier theorem via quantum group Pontryagin duality.
+          Harmonic analysis for Dirac-like operators on semi-finite von Neumann algebras.
         </div>
       </div>
     </div>
 
     <div class="entry">
-      <div class="entry-year">2017 – 2018</div>
+      <div class="entry-year">Dec 2017 – Sep 2018</div>
       <div class="entry-body">
         <div class="entry-title">Research Associate <small style="font-weight:400">(EPSRC EP/R003025/1)</small></div>
         <div class="entry-sub">Imperial College London</div>
         <div class="entry-desc">
-          Characterised Connes spectral triples on compact quantum matrix groups; established
-          Schwartz kernel theorems and global pseudo-differential calculus on compact quantum groups.
+          The same project, before the grant moved to Queen Mary.
         </div>
       </div>
     </div>
@@ -643,8 +673,7 @@
         <div class="entry-desc">
           Thesis: <em>L<sup>p</sup>–L<sup>q</sup> Fourier multipliers on locally compact groups</em> (awarded 1 July 2018).
           Advisor: Prof. Michael Ruzhansky. Examiners: Prof. Fulvio Ricci, Prof. Ari Laptev.
-          Novel analytical frameworks bridging Connes' noncommutative geometry with Drinfeld's
-          quantum group theory. Funded by an EPSRC Doctoral Studentship.
+          Funded by an EPSRC Doctoral Studentship.
         </div>
       </div>
     </div>
@@ -673,7 +702,7 @@
 
   <!-- ── Selected Talks ──────────────────────────────────────────────────── -->
   <section id="talks">
-    <h2 class="section-title"><span class="chev">›</span>Selected Invited Talks</h2>
+    <h2 class="section-title"><span class="chev">›</span>Talks</h2>
 
     <div class="entry">
       <div class="entry-year">Jul 2025</div>
@@ -738,28 +767,21 @@
     <h2 class="section-title"><span class="chev">›</span>Awards &amp; Funding</h2>
 
     <div class="entry">
-      <div class="entry-year">2026 – 2028</div>
+      <div class="entry-year">Apr 2026</div>
       <div class="entry-body">
-        <div class="entry-title">Kazakhstan Ministry of Science Grant — Principal Investigator <em style="font-weight:400">(under review)</em></div>
-        <div class="entry-sub">£175K · 36 months</div>
-        <div class="entry-desc">
-          Fourier multipliers on non-commutative spaces and applications. Hörmander-type multiplier
-          theorems on general von Neumann algebras, extending the Paley, Hausdorff–Young and
-          Hardy–Littlewood inequalities to noncommutative spaces, with applications to heat
-          semigroups and abstract Klein–Gordon equations. Planned visits to Oxford and London.
-        </div>
+        <div class="entry-title">UK Global Talent endorsement (Exceptional Promise)</div>
+        <div class="entry-sub">The Royal Society</div>
       </div>
     </div>
 
     <div class="entry">
-      <div class="entry-year">2017 – 2020</div>
+      <div class="entry-year">From 2017</div>
       <div class="entry-body">
-        <div class="entry-title">EPSRC Research Grant EP/R003025/1 — PI: M. Ruzhansky</div>
-        <div class="entry-sub">£500K</div>
+        <div class="entry-title">EPSRC grant EP/R003025 — PI: Prof. Michael Ruzhansky</div>
+        <div class="entry-sub">Regularity in affiliated von Neumann algebras and applications to partial differential equations</div>
         <div class="entry-desc">
-          I wrote the research proposal, which Prof. Ruzhansky submitted as PI. The grant funded my
-          postdoctoral positions at Imperial College London and Queen Mary University of London
-          (harmonic analysis in semi-finite von Neumann algebras and quantum groups).
+          I co-wrote the proposal; Prof. Ruzhansky was the PI. The grant funded my research posts at
+          Imperial College London and Queen Mary University of London.
         </div>
       </div>
     </div>
@@ -802,9 +824,21 @@
     <div class="entry">
       <div class="entry-year">2020 – 2021</div>
       <div class="entry-body">
-        <div class="entry-title">Associate Professor, Computer Science</div>
+        <div class="entry-title">Assistant Professor, Computer Science</div>
         <div class="entry-sub">Suleyman Demirel University</div>
-        <div class="entry-desc">Data science and machine learning courses.</div>
+        <div class="entry-desc">Data science, Python fundamentals and statistical learning.</div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-year">2017 – 2018</div>
+      <div class="entry-body">
+        <div class="entry-title">Courses taught as Research Associate</div>
+        <div class="entry-sub">Imperial College London</div>
+        <div class="entry-desc">
+          High Performance Computing (M3C), Data Science and introduction to R (M3A50),
+          Regression and Statistical Computing.
+        </div>
       </div>
     </div>
 
@@ -814,29 +848,35 @@
         <div class="entry-title">Graduate Teaching Assistant</div>
         <div class="entry-sub">Imperial College London</div>
         <div class="entry-desc">
-          High Performance Computing (M3C), Data Science (M3A50), Multivariable Calculus,
-          Analysis I &amp; II, Algebra, Real Analysis. Joint Maths &amp; Computing Tutor.
+          Multivariable Calculus, Analysis I &amp; II, Algebra, Real Analysis. Joint Maths &amp; Computing Tutor.
         </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-year">2017 – present</div>
+      <div class="entry-body">
+        <div class="entry-title">Reviewer</div>
+        <div class="entry-sub">zbMATH Open</div>
       </div>
     </div>
 
     <div class="entry">
       <div class="entry-year">2018 – present</div>
       <div class="entry-body">
-        <div class="entry-title">Reviewer</div>
-        <div class="entry-sub">zbMATH Open &nbsp;·&nbsp; Junior Member, Newton Institute, Cambridge</div>
+        <div class="entry-title">Junior Member</div>
+        <div class="entry-sub">Newton Institute, Cambridge</div>
       </div>
     </div>
 
-    <h3 class="subheading">Academic collaborations</h3>
+    <h3 class="subheading">Co-authors</h3>
     <p class="collab-list">
-      Prof. Michael Ruzhansky (Imperial / Ghent); Prof. Shahn Majid (QMUL); Prof. Yulia Kuznetsova (Franche-Comté);
-      Prof. Terry Lyons FRS (Oxford); Dr Alexis Arnaudon (Imperial); Prof. Fedor Sukochev (UNSW, planned).
+      A. Arnaudon, Y. Kuznetsova, E. Liflyand, S. Majid, E. Nursultanov, M. Ruzhansky, K. Tulenov, V. V. Vlasov, H. Zhang.
     </p>
   </section>
 
   <footer>
-    <span>© 2026 Rauan Akylzhanov</span>
+    <span>© 2027 Rauan Akylzhanov</span>
   </footer>
 
 </div>
